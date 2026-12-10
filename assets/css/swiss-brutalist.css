@@ -206,6 +206,7 @@ html .swiss-brutalist .publication-family__summary h2 { grid-column: 2; max-widt
 html .swiss-brutalist #main .publication-feature { display: grid; grid-template-columns: 43px minmax(0,1fr) 290px; gap: 22px; margin: 0; padding: 30px 0; overflow: visible; border: 0; border-top: 2px solid var(--site-ink); border-radius: 0; background: transparent; box-shadow: none; transform: none; translate: none; }
 .swiss-brutalist .publication-record-number { grid-column: 1; grid-row: 1; padding-top: 4px; color: var(--site-accent); font: 400 12px/1.5 var(--swiss-mono); }
 .swiss-brutalist .publication-record-copy { grid-column: 2; grid-row: 1; min-width: 0; }
+.swiss-brutalist .publication-feature--text-only .publication-record-copy { grid-column: 2 / -1; }
 .swiss-brutalist .publication-record-figure { grid-column: 3; grid-row: 1; align-self: start; min-width: 0; padding-left: 18px; border-left: 1px solid var(--site-ink); }
 .swiss-brutalist .publication-family .publication-feature__image { display: block; float: none; width: 100%; max-width: none; height: auto; margin: 0; padding: 8px; border: 1px solid var(--site-ink); background: #fff; object-fit: contain; }
 .swiss-brutalist .publication-record-figure .publication-lightbox__trigger, .swiss-brutalist .publication-figure-toggle { display: block; float: none; width: 100%; max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; }

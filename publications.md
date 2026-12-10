@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/index.html
 title: Publications
 description: "Research publications by Dane Malenfant on agentic and multi-agent reinforcement learning, reciprocity, memory, continual learning, generative modelling, and AI governance."
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-10
 ---
 
 <nav class="section-nav" aria-label="Research programmes">
@@ -11,6 +11,7 @@ last_modified_at: 2026-11-28
     <a href="#reciprocity">Reciprocity</a>
     <a href="#learning">Learning, memory, and generalization</a>
     <a href="#society">AI in society and culture</a>
+    <a href="#thesis">MSc thesis</a>
   </div>
 </nav>
 
@@ -467,6 +468,57 @@ last_modified_at: 2026-11-28
         >
         <figcaption class="publication-record-caption">Figure 2. Feature weights from Random Forest models trained on annotated literary and SemEval data. Semantic similarity is the strongest indicator of causal relations in both datasets, with verb-related features also contributing.</figcaption>
       </figure>
+    </article>
+  </div>
+</section>
+
+<section class="publication-family" id="thesis" aria-labelledby="thesis-section-title">
+  <header class="publication-family__header" data-reveal>
+    <div class="publication-family__summary">
+      <p class="publication-family__eyebrow">Graduate research · 2026</p>
+      <h2 id="thesis-section-title">Master's Thesis</h2>
+      <p>Cooperation, delayed reciprocity, and credit assignment in decentralized learning.</p>
+    </div>
+  </header>
+
+  <div class="publication-family__papers">
+    <article class="publication-feature publication-feature--text-only" aria-labelledby="hidden-gifts-thesis-title" data-reveal>
+      <span class="publication-record-number" aria-hidden="true">09</span>
+      <div class="publication-record-copy">
+        <div class="publication-feature__status" aria-label="Publication type">
+          <span class="status-badge">MSc thesis</span>
+        </div>
+        <p class="publication-feature__eyebrow">McGill University · School of Computer Science · 2026</p>
+        <h3 id="hidden-gifts-thesis-title">The Challenge of Hidden Gifts in Multi-Agent Reinforcement Learning</h3>
+        <p class="publication-feature__authors"><strong>Dane Malenfant</strong> · Supervisor: Blake Richards</p>
+
+        <dl class="publication-feature__details">
+          <dt>Question</dt>
+          <dd>How can decentralized agents learn to help one another when the benefits of their actions are delayed and difficult to observe?</dd>
+
+          <dt>Contribution</dt>
+          <dd>My thesis develops the hidden-gifts framework and the Manitokan shared-key task to study implicit reciprocity. It shows how action history and a policy-gradient correction enable cooperative key-sharing using only local observations and trajectories, connecting the method to learning-aware agents, inverse reinforcement learning, and influence functions.</dd>
+        </dl>
+
+        <nav class="publication-feature__links" aria-label="Resources for The Challenge of Hidden Gifts MSc thesis">
+          <a href="https://mcgill.scholaris.ca/items/38076df2-5012-4385-b46b-2b43d8739fa8">McGill repository</a>
+          <a href="https://mcgill.scholaris.ca/bitstreams/fb0f496b-990f-42f6-9961-59e91a4ffc71/download">Thesis PDF</a>
+          <a href="https://doi.org/10.82308/56247">DOI</a>
+        </nav>
+        <div class="publication-copy-sources" hidden>
+          <span data-copy-source="citation">Malenfant, D. (2026). The challenge of hidden gifts in multi-agent reinforcement learning [Master's thesis, McGill University]. https://doi.org/10.82308/56247</span>
+          <pre data-copy-source="bibtex">@mastersthesis{malenfant2026hiddengiftsthesis,
+  title={The Challenge of Hidden Gifts in Multi-Agent Reinforcement Learning},
+  author={Malenfant, Dane},
+  school={McGill University},
+  type={Master of Science thesis},
+  year={2026},
+  doi={10.82308/56247},
+  url={https://mcgill.scholaris.ca/items/38076df2-5012-4385-b46b-2b43d8739fa8}
+}</pre>
+          <span data-copy-source="doi">10.82308/56247</span>
+        </div>
+      </div>
     </article>
   </div>
 </section>
