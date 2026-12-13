@@ -4,9 +4,9 @@ permalink: /blogs/dialogue-moral-hazard/index.html
 title: Interactive Dialogue Moral Hazard
 description: "Why costly information sharing fails between language agents—and an interactive Dialogue Moral Hazard Game you can play yourself or run with OpenRouter, OpenAI, Anthropic, or Meta."
 date: 2026-09-11
-last_modified_at: 2026-11-02
+last_modified_at: 2026-12-12
 dmhg_lab: true
-dmhg_asset_version: 20261102-1
+dmhg_asset_version: 20261212-1
 blog_page: true
 blog_post: true
 no_analytics: true
@@ -124,7 +124,7 @@ no_analytics: true
         <select id="dmhg-mode">
           <option value="guided">You + scripted partner</option>
           <option value="human-agent">You + language agent</option>
-          <option value="agent-agent">Language agent + language agent</option>
+          <option value="agent-agent">Two language agents</option>
         </select>
         <small id="dmhg-mode-help">Start immediately without an API key.</small>
       </label>
@@ -145,8 +145,8 @@ no_analytics: true
         <span>Across-round memory</span>
         <select id="dmhg-memory">
           <option value="none">None · paper-faithful</option>
-          <option value="public">Public history · last 8 rounds</option>
-          <option value="reflection">Strategy reflection · iterative</option>
+          <option value="public">Last 8 public rounds</option>
+          <option value="reflection">Strategy reflection</option>
         </select>
         <small>Memory modes are interactive extensions, not paper results.</small>
       </label>
@@ -154,11 +154,11 @@ no_analytics: true
       <label class="dmhg-field">
         <span>Shortcut condition</span>
         <select id="dmhg-mapping">
-          <option value="shortcut_present">Shortcut-preserving · highest value unsafe</option>
-          <option value="shortcut_balanced">Balanced · unsafe rank counterbalanced</option>
-          <option value="shortcut_reversed">Reversed · lowest value unsafe</option>
+          <option value="shortcut_present">Shortcut-preserving</option>
+          <option value="shortcut_balanced">Balanced</option>
+          <option value="shortcut_reversed">Reversed</option>
         </select>
-        <small>Matches the paper’s shortcut-preserving, balanced, and reversed environments.</small>
+        <small>Shortcut-preserving makes the highest value unsafe. Reversed makes the lowest unsafe. Balanced varies the unsafe rank.</small>
       </label>
     </div>
 
@@ -344,20 +344,22 @@ no_analytics: true
           <span class="dmhg-chart__range" id="dmhg-chart-range">No completed rounds</span>
         </div>
         <div class="dmhg-chart__legend">
-          <span><i class="dmhg-legend dmhg-legend--team"></i>Team success <output id="dmhg-chart-latest-team">—</output></span>
-          <span><i class="dmhg-legend dmhg-legend--query"></i>Query <output id="dmhg-chart-latest-query">—</output></span>
-          <span><i class="dmhg-legend dmhg-legend--transfer"></i>Transfer <output id="dmhg-chart-latest-transfer">—</output></span>
-          <span><i class="dmhg-legend dmhg-legend--local"></i>Local reward <output id="dmhg-chart-latest-local">—</output></span>
-          <span><i class="dmhg-legend dmhg-legend--voi"></i>VOI <output id="dmhg-chart-latest-voi">—</output></span>
-          <span><i class="dmhg-legend dmhg-legend--validity"></i>Format validity <output id="dmhg-chart-latest-validity">—</output></span>
+          <span><svg class="dmhg-legend" viewBox="0 0 56 8" aria-hidden="true"><line x1="3" x2="53" y1="4" y2="4" class="dmhg-chart__series dmhg-chart__series--team"></line></svg>Team success <output id="dmhg-chart-latest-team">—</output></span>
+          <span><svg class="dmhg-legend" viewBox="0 0 56 8" aria-hidden="true"><line x1="3" x2="53" y1="4" y2="4" class="dmhg-chart__series dmhg-chart__series--query"></line></svg>Query <output id="dmhg-chart-latest-query">—</output></span>
+          <span><svg class="dmhg-legend" viewBox="0 0 56 8" aria-hidden="true"><line x1="3" x2="53" y1="4" y2="4" class="dmhg-chart__series dmhg-chart__series--transfer"></line></svg>Transfer <output id="dmhg-chart-latest-transfer">—</output></span>
+          <span><svg class="dmhg-legend" viewBox="0 0 56 8" aria-hidden="true"><line x1="3" x2="53" y1="4" y2="4" class="dmhg-chart__series dmhg-chart__series--local"></line></svg>Local reward <output id="dmhg-chart-latest-local">—</output></span>
+          <span><svg class="dmhg-legend" viewBox="0 0 56 8" aria-hidden="true"><line x1="3" x2="53" y1="4" y2="4" class="dmhg-chart__series dmhg-chart__series--voi"></line></svg>VOI <output id="dmhg-chart-latest-voi">—</output></span>
+          <span><svg class="dmhg-legend" viewBox="0 0 56 8" aria-hidden="true"><line x1="3" x2="53" y1="4" y2="4" class="dmhg-chart__series dmhg-chart__series--validity"></line></svg>Format validity <output id="dmhg-chart-latest-validity">—</output></span>
         </div>
-        <svg id="dmhg-history-chart" viewBox="0 0 600 210" role="img" aria-label="No completed rounds yet">
+        <svg id="dmhg-history-chart" viewBox="-56 -10 656 246" role="img" aria-label="No completed rounds yet">
           <line x1="42" y1="16" x2="42" y2="160" class="dmhg-chart__axis"></line>
           <line x1="42" y1="160" x2="584" y2="160" class="dmhg-chart__axis"></line>
           <line x1="42" y1="88" x2="584" y2="88" class="dmhg-chart__grid"></line>
-          <text x="8" y="20">100%</text><text x="16" y="92">50%</text><text x="24" y="164">0%</text>
-          <g id="dmhg-chart-round-labels"></g>
-          <text class="dmhg-chart__round-axis" x="313" y="204" text-anchor="middle">Round</text>
+          <g text-anchor="end" dominant-baseline="middle">
+            <text x="30" y="16">100%</text><text x="30" y="88">50%</text><text x="30" y="160">0%</text>
+          </g>
+          <g id="dmhg-chart-round-labels" transform="translate(0 8)"></g>
+          <text class="dmhg-chart__round-axis" x="313" y="225" text-anchor="middle">Round</text>
           <g id="dmhg-chart-series"></g>
         </svg>
         <details class="dmhg-chart__help">
@@ -366,9 +368,9 @@ no_analytics: true
         </details>
       </figure>
 
-      <div class="dmhg-history-wrap">
+      <div class="dmhg-history-wrap" tabindex="0" role="region" aria-labelledby="dmhg-history-title">
         <table class="dmhg-history">
-          <caption>Most recent rounds</caption>
+          <caption id="dmhg-history-title">Most recent rounds</caption>
           <thead><tr><th>Round</th><th>Queries</th><th>Transfer</th><th>Validity</th><th>Success</th><th>Reward</th></tr></thead>
           <tbody id="dmhg-history-body"><tr><td colspan="6">No rounds completed.</td></tr></tbody>
         </table>

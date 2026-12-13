@@ -3,7 +3,7 @@ layout: page
 permalink: /presentations/index.html
 title: Presentations
 description: "Invited talks, panels, and research poster presentations by Dane Malenfant."
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-12
 ---
 
 <nav class="section-nav" aria-label="Presentation sections">
@@ -105,12 +105,19 @@ last_modified_at: 2026-11-03
   <h2 id="posters">Posters</h2>
   <div class="card-grid">
     <article class="content-card" data-reveal>
-      <p class="eyebrow">August 2026 · Montréal</p>
+      <p class="eyebrow">2025–2026 · Five presentations</p>
       <h3>The Challenge of Hidden Gifts in Multi-Agent Reinforcement Learning</h3>
       <p class="content-card__description"><strong>Dane Malenfant</strong> and Blake Aaron Richards</p>
-      <p class="content-card__meta">Third Reinforcement Learning Conference (RLC 2026)</p>
+      <ul class="poster-venues" aria-label="Poster presentations of The Challenge of Hidden Gifts">
+        <li><time datetime="2026-08">August 2026</time><span>Third Reinforcement Learning Conference (RLC 2026) · Montréal</span></li>
+        <li><time datetime="2025-10">October 2025</time><span>IVADO Digital Futures · Montréal</span></li>
+        <li><time datetime="2025-09">September 2025</time><span>Mila Welcome Session · Montréal</span></li>
+        <li><time datetime="2025-09">September 2025</time><span>18th European Workshop on Reinforcement Learning · Tübingen</span></li>
+        <li><time datetime="2025-08">August 2025</time><span>Coordination and Cooperation in MARL Workshop · RLC · Edmonton</span></li>
+      </ul>
       <div class="content-card__actions">
-        <a href="https://rlj.org/papers/malenfant2026the">Paper</a>
+        <a href="https://rlj.org/papers/malenfant2026the">RLC paper</a>
+        <a href="https://arxiv.org/abs/2505.20579">arXiv</a>
       </div>
     </article>
 
@@ -123,38 +130,6 @@ last_modified_at: 2026-11-03
         <a href="/file/wmw2026.pdf">Poster</a>
         <a href="https://arxiv.org/abs/2603.06813">Paper</a>
       </div>
-    </article>
-
-    <article class="content-card" data-reveal>
-      <p class="eyebrow">October 2025 · Montréal</p>
-      <h3>The Challenge of Hidden Gifts in Multi-Agent Reinforcement Learning</h3>
-      <p class="content-card__description"><strong>Dane Malenfant</strong> and Blake Richards</p>
-      <p class="content-card__meta">IVADO Digital Futures</p>
-      <div class="content-card__actions"><a href="https://arxiv.org/abs/2505.20579">Paper</a></div>
-    </article>
-
-    <article class="content-card" data-reveal>
-      <p class="eyebrow">September 2025 · Montréal</p>
-      <h3>The Challenge of Hidden Gifts in Multi-Agent Reinforcement Learning</h3>
-      <p class="content-card__description"><strong>Dane Malenfant</strong> and Blake Richards</p>
-      <p class="content-card__meta">Mila Welcome Session</p>
-      <div class="content-card__actions"><a href="https://arxiv.org/abs/2505.20579">Paper</a></div>
-    </article>
-
-    <article class="content-card" data-reveal>
-      <p class="eyebrow">September 2025 · Tübingen</p>
-      <h3>The Challenge of Hidden Gifts in Multi-Agent Reinforcement Learning</h3>
-      <p class="content-card__description"><strong>Dane Malenfant</strong> and Blake Richards</p>
-      <p class="content-card__meta">18th European Workshop on Reinforcement Learning</p>
-      <div class="content-card__actions"><a href="https://arxiv.org/abs/2505.20579">Paper</a></div>
-    </article>
-
-    <article class="content-card" data-reveal>
-      <p class="eyebrow">August 2025 · Edmonton</p>
-      <h3>The Challenge of Hidden Gifts in Multi-Agent Reinforcement Learning</h3>
-      <p class="content-card__description"><strong>Dane Malenfant</strong> and Blake Richards</p>
-      <p class="content-card__meta">Coordination and Cooperation in MARL Workshop · RLC</p>
-      <div class="content-card__actions"><a href="https://arxiv.org/abs/2505.20579">Paper</a></div>
     </article>
 
     <article class="content-card" data-reveal>

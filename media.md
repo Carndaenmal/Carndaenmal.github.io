@@ -3,10 +3,8 @@ layout: page
 permalink: /media/index.html
 title: Media
 description: "Podcasts, articles, radio appearances, and magazine features with Dane Malenfant."
-last_modified_at: 2026-08-21
+last_modified_at: 2026-12-12
 ---
-
-<p>Selected interviews, profiles, and coverage spanning research, Indigenous mentorship, reciprocal AI, and ecological approaches to technology.</p>
 
 <nav class="section-nav" aria-label="Media sections">
   <div class="section-nav__scroll">

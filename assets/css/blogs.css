@@ -195,7 +195,6 @@
 
 .dmhg-article-section {
   padding-top: 0.2rem;
-  scroll-margin-top: 8rem;
 }
 
 .dmhg-article-section + .dmhg-article-section {
@@ -278,7 +277,6 @@
 
 .dmhg-play-intro {
   margin-bottom: 1rem;
-  scroll-margin-top: 8rem;
 }
 
 .dmhg-play-intro h2 {

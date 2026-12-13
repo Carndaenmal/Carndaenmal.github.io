@@ -21,9 +21,8 @@
         <div class="identity-bottom">
           <p class="identity-hero__focus">{{ page.masthead_focus }}</p>
           <div class="page-actions" aria-label="Primary links">
-            <a class="site-button site-button--primary" href="/publications/">View publications</a>
-            <a class="site-button site-button--secondary" href="/file/Academic_CV.pdf">Download CV</a>
-            <a class="site-button site-button--secondary" href="mailto:{{ site.owner.email }}">Email me</a>
+            <a class="site-button site-button--primary" href="/publications/">Publications</a>
+            <a class="site-button site-button--secondary" href="/blogs/">Interactive blog</a>
           </div>
         </div>
       </header>
@@ -31,9 +30,12 @@
       <h1 class="sr-only" itemprop="headline">{{ page.title }}</h1>
       {% else %}
       <header class="swiss-page-header">
-        <p class="swiss-page-kicker">{% for link in site.links %}{% if link.title == page.title %}0{{ forloop.index }} / {% endif %}{% endfor %}Research &amp; writing</p>
         <h1 itemprop="headline">{{ page.title }}.</h1>
-        {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+        {% for link in site.links %}
+          {% if link.title == page.title %}
+          <span class="swiss-page-kicker" aria-hidden="true">0{{ forloop.index }} / 0{{ forloop.length }}</span>
+          {% endif %}
+        {% endfor %}
       </header>
       {% endif %}
       {% if page.image.feature %}<img class="page-feature-image" src="/images/{{ page.image.feature }}" alt="{{ page.title }} feature image" itemprop="primaryImageOfPage">{% endif %}

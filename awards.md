@@ -3,7 +3,7 @@ layout: page
 permalink: /awards/index.html
 title: Awards
 description: "Fellowships, research communication awards, and community honours received by Dane Malenfant."
-last_modified_at: 2026-09-12
+last_modified_at: 2026-12-12
 ---
 
 <nav class="section-nav" aria-label="Award sections">
@@ -17,9 +17,9 @@ last_modified_at: 2026-09-12
 <section class="page-section" aria-labelledby="awards-heading">
   <h2 id="awards-heading" class="sr-only">Awards</h2>
   <div class="card-grid">
-    <article class="content-card content-card--timeline" data-reveal>
+    <article class="content-card content-card--timeline" id="fellowships" data-reveal>
       <p class="eyebrow">Academic support</p>
-      <h3 id="fellowships">Fellowships &amp; Scholarships</h3>
+      <h3>Fellowships &amp; Scholarships</h3>
       <ol class="timeline-list timeline-list--progress timeline-list--split">
         <li class="timeline-row">
           <time datetime="2026">2026</time>
@@ -40,9 +40,9 @@ last_modified_at: 2026-09-12
       </ol>
     </article>
 
-    <article class="content-card content-card--timeline" data-reveal>
+    <article class="content-card content-card--timeline" id="presentation-awards" data-reveal>
       <p class="eyebrow">Research communication</p>
-      <h3 id="presentation-awards">Poster &amp; Presentation Awards</h3>
+      <h3>Poster &amp; Presentation Awards</h3>
       <ol class="timeline-list timeline-list--progress timeline-list--split">
         <li class="timeline-row">
           <time datetime="2025">2025</time>
@@ -59,9 +59,9 @@ last_modified_at: 2026-09-12
       </ol>
     </article>
 
-    <article class="content-card content-card--timeline" data-reveal>
+    <article class="content-card content-card--timeline" id="community-travel" data-reveal>
       <p class="eyebrow">Community engagement</p>
-      <h3 id="community-travel">Community &amp; Travel</h3>
+      <h3>Community &amp; Travel</h3>
       <ol class="timeline-list timeline-list--progress timeline-list--split">
         <li class="timeline-row">
           <time datetime="2025">2025</time>

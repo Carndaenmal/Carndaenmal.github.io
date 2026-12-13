@@ -1,0 +1,8 @@
+<ol class="timeline-list news-list">
+  {% for item in include.items %}
+  <li class="timeline-row">
+    <time datetime="{{ item.month }}">{{ item.month | append: '-01' | date: '%B %Y' }}</time>
+    <div>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+  </li>
+  {% endfor %}
+</ol>
