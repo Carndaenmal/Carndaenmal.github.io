@@ -1,4 +1,7 @@
 # Newest first. The first three entries are shown above the archive.
+- month: "2026-12"
+  text: >-
+    [*Moral Hazard in Multi-Agent Language Models*](https://openreview.net/forum?id=jsJJJvOXwr), [*Reinforcing the World’s Edge*](https://openreview.net/forum?id=cEfZQYRhub), and [*KV-streams*](https://openreview.net/forum?id=vkkZQI800a) were accepted to ICLR 2027.
 - month: "2026-11"
   text: >-
     [*Moral Hazard in Multi-Agent Language Models*](https://openreview.net/forum?id=PjjeUhbmbx) was accepted for an oral presentation at the [Trustworthy AI for Good (AI4GOOD)](https://trustworthy-ai-for-good.github.io/) workshop at NeurIPS 2026.

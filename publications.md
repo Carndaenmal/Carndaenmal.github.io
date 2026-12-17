@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/index.html
 title: Publications
 description: "Research publications by Dane Malenfant on agentic and multi-agent reinforcement learning, reciprocity, memory, continual learning, generative modelling, and AI governance."
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 <nav class="section-nav" aria-label="Research programmes">
@@ -83,9 +83,9 @@ last_modified_at: 2026-12-12
       <span class="publication-record-number" aria-hidden="true">02</span>
       <div class="publication-record-copy">
       <div class="publication-feature__status" aria-label="Publication status">
-        <span class="status-badge">Accepted · Oral</span>
+        <span class="status-badge">Accepted · ICLR 2027</span>
       </div>
-      <p class="publication-feature__eyebrow">AI4GOOD @ NeurIPS 2026 · Social Simulation with LLMs @ COLM 2026 · arXiv v7, September 2026</p>
+      <p class="publication-feature__eyebrow">AI4GOOD @ NeurIPS 2026 (oral) · Social Simulation with LLMs @ COLM 2026 · arXiv v7, September 2026</p>
       <h3 id="moral-hazard-title">Moral Hazard in Multi-Agent Language Models</h3>
       <p class="publication-feature__authors"><strong>Dane Malenfant</strong></p>
 
@@ -136,7 +136,7 @@ last_modified_at: 2026-12-12
       <span class="publication-record-number" aria-hidden="true">03</span>
       <div class="publication-record-copy">
       <div class="publication-feature__status" aria-label="Publication status">
-        <span class="status-badge">Accepted</span>
+        <span class="status-badge">Accepted · ICLR 2027</span>
       </div>
       <p class="publication-feature__eyebrow">Continual World Models Workshop @ NeurIPS 2026 · World Modeling Workshop 2026 · arXiv v3, September 2026</p>
       <h3 id="worlds-edge-title">Reinforcing the World's Edge: A Continual Learning Problem in the Multi-Agent-World Boundary</h3>
@@ -200,7 +200,7 @@ last_modified_at: 2026-12-12
       <span class="publication-record-number" aria-hidden="true">04</span>
       <div class="publication-record-copy">
       <div class="publication-feature__status" aria-label="Publication status">
-        <span class="status-badge">Preprint</span>
+        <span class="status-badge">Accepted · ICLR 2027</span>
       </div>
       <p class="publication-feature__eyebrow">arXiv v3 · October 2026</p>
       <h3 id="kv-streams-title">KV-streams for Efficient Compaction in Agentic Reinforcement Learning</h3>
